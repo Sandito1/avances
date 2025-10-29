@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Restaurante</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff8a65, #d84315);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    .register-box {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 15px;
+      width: 350px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 25px;
+      background: #ff8a65;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffccbc;
+      color: #d84315;
+    }
+
+    a {
+      display: block;
+      margin-top: 10px;
+      color: #ffccbc;
+    }
+  </style>
+</head>
+<body>
+  <div class="register-box">
+    <h2>Crear Cuenta</h2>
+    <!-- ✅ Flask procesará esta ruta POST -->
+    <form action="{{ url_for('register') }}" method="post">
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo" required>
+      <input type="tel" placeholder="Teléfono" required>
+      <input type="password" placeholder="Contraseña" required>
+      <input type="password" placeholder="Confirmar Contraseña" required>
+      <button type="submit">Registrarse</button>
+    </form>
+
+    <!-- ✅ Enlaces correctos con Flask -->
+    <a href="{{ url_for('login') }}">¿Ya tienes cuenta? Inicia sesión</a>
+    <a href="{{ url_for('index') }}">Volver al inicio</a>
+  </div>
+</body>
+</html>

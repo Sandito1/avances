@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - Restaurante</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fbe9e7;
+      color: #333;
+    }
+
+    header {
+      background: #d84315;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header a {
+      color: #ffccbc;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .cart-container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #d84315;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    table th, table td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background: #ff7043;
+      color: white;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      text-align: center;
+    }
+
+    .total {
+      text-align: right;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btns {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    button {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-confirm {
+      background: #ff7043;
+      color: white;
+    }
+
+    .btn-confirm:hover {
+      background: #ffccbc;
+      color: #d84315;
+    }
+
+    .btn-back {
+      background: #eee;
+      color: #333;
+    }
+
+    .btn-back:hover {
+      background: #ddd;
+    }
+
+    footer {
+      background: #d84315;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🛒 Carrito de Compras</h1>
+    <a href="menu.html">Menú</a> | 
+    <a href="index.html">Cerrar Sesión</a>
+  </header>
+
+  <div class="cart-container">
+    <h2>Tu Pedido</h2>
+    <table>
+      <tr>
+        <th>Plato</th>
+        <th>Cantidad</th>
+        <th>Precio</th>
+        <th>Subtotal</th>
+      </tr>
+      <tr>
+        <td>Pizza Napolitana</td>
+        <td><input type="number" value="2" min="1"></td>
+        <td>$25.000</td>
+        <td>$50.000</td>
+      </tr>
+      <tr>
+        <td>Hamburguesa Doble</td>
+        <td><input type="number" value="1" min="1"></td>
+        <td>$18.000</td>
+        <td>$18.000</td>
+      </tr>
+    </table>
+
+    <div class="total">
+      <b>Total: $68.000</b>
+    </div>
+
+    <div class="btns">
+      <button class="btn-back" onclick="window.location.href='menu.html'">Seguir comprando</button>
+      <button class="btn-confirm" onclick="window.location.href='order.html'">Confirmar Pedido</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Restaurante Bacano</p>
+  </footer>
+</body>
+</html>
